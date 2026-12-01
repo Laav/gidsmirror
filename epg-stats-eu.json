@@ -1,5 +1,5 @@
 {
-  "published_at": 1796159526,
+  "published_at": 1796162431,
   "bytes": 45619524,
   "complete": true,
   "channels": 19501,
@@ -45,6 +45,6 @@
   "unknown": 15064,
   "first": 1796095080,
   "last": 1796418000,
-  "source_at": 1796159516,
+  "source_at": 1796162422,
   "sha256": "bf64aa08d4296cb8fa8417bbc2c2db898f31d15fd023c37bd9a494cf0cc2ed2e"
 }
