@@ -1,0 +1,51 @@
+name: EPG publish
+run-name: EPG ${{ inputs.region }}
+on:
+  workflow_dispatch:
+    inputs:
+      region:
+        description: EPG variant
+        required: true
+        type: choice
+        options:
+          - eu
+          - eu-light
+          - world
+permissions:
+  contents: write
+# Separate groups: one region cannot cancel another region's pending run.
+concurrency:
+  group: epg-${{ inputs.region }}
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: main
+          fetch-depth: 1
+      - name: PHP dependencies
+        run: |
+          if ! php -r 'exit(extension_loaded("curl") && extension_loaded("xmlreader") && extension_loaded("zlib") ? 0 : 1);'; then
+            sudo apt-get update -q
+            sudo apt-get install -y php-cli php-curl php-xml
+          fi
+          php -r 'exit(extension_loaded("curl") && extension_loaded("xmlreader") && extension_loaded("zlib") ? 0 : 1);'
+      - name: Generate EPG
+        env:
+          REGION: ${{ inputs.region }}
+          EU_URL: ${{ secrets.EU_URL }}
+          WORLD_URL: ${{ secrets.WORLD_URL }}
+          EPG_HTTP_UA: ${{ vars.EPG_HTTP_UA }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/epg-output"
+          php .github/scripts/generate.php "$REGION" "$RUNNER_TEMP/epg-output" "$GITHUB_WORKSPACE"
+          gzip -t "$RUNNER_TEMP/epg-output/"*.xml.gz
+      - name: Publish and verify
+        env:
+          REGION: ${{ inputs.region }}
+        run: python3 .github/scripts/publish.py "$REGION" "$RUNNER_TEMP/epg-output"
