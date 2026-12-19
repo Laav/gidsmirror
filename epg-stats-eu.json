@@ -1,9 +1,9 @@
 {
-  "published_at": 1797692438,
-  "bytes": 46808795,
+  "published_at": 1797717644,
+  "bytes": 67048147,
   "complete": true,
-  "channels": 22121,
-  "programmes": 593184,
+  "channels": 22165,
+  "programmes": 588041,
   "countries": {
     "AL": 209,
     "AM": 1,
@@ -42,9 +42,9 @@
     "SI": 19,
     "TR": 94
   },
-  "unknown": 17713,
-  "first": 1797605400,
-  "last": 1797922800,
-  "source_at": 1797692428,
-  "sha256": "7d5702d0b494ff8cfb739da04f4b704dafc9cfeb97e3957c14087422a5a2c692"
+  "unknown": 17757,
+  "first": 1797638400,
+  "last": 1797960600,
+  "source_at": 1797717632,
+  "sha256": "96b1cd210c05013a46bb291c8420ec70e8621677a95db5291195cb733aabfd89"
 }
