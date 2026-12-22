@@ -1,9 +1,9 @@
 {
-  "published_at": 1797952543,
-  "bytes": 44870605,
+  "published_at": 1797977741,
+  "bytes": 44067362,
   "complete": true,
   "channels": 30530,
-  "programmes": 618036,
+  "programmes": 608533,
   "countries": {
     "AG": 9,
     "AI": 22,
@@ -71,16 +71,16 @@
     "TH": 24,
     "TT": 1,
     "TV": 4,
-    "US": 1933,
+    "US": 1934,
     "UY": 6,
     "VE": 11,
     "VG": 2,
     "VN": 19,
     "ZA": 86
   },
-  "unknown": 25869,
-  "first": 1797868800,
-  "last": 1798174800,
-  "source_at": 1797952532,
-  "sha256": "17356970c5ffc7d6fa55ed0dd95835e4ce64349933ebd4df4b6df871dd7820c1"
+  "unknown": 25868,
+  "first": 1797890400,
+  "last": 1798220400,
+  "source_at": 1797977729,
+  "sha256": "78a0e5d08efc9d424c96aced81874d15e61b7f24118ba1bdb0b04feaa6eb2c76"
 }
