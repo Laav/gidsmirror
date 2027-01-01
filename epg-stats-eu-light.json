@@ -1,20 +1,20 @@
 {
-  "published_at": 1798816238,
-  "bytes": 14306024,
+  "published_at": 1798841444,
+  "bytes": 15602280,
   "complete": true,
-  "channels": 1702,
-  "programmes": 89687,
+  "channels": 1604,
+  "programmes": 92739,
   "countries": {
-    "BE": 131,
-    "DE": 541,
-    "ES": 266,
-    "FR": 372,
-    "IT": 156,
-    "NL": 236
+    "BE": 121,
+    "DE": 547,
+    "ES": 264,
+    "FR": 373,
+    "IT": 162,
+    "NL": 137
   },
   "unknown": 0,
-  "first": 1798755300,
-  "last": 1799038800,
-  "source_at": 1798815624,
-  "sha256": "709d6369fba60c7e68d227be63d64e29d89031fbbba697505106d4a62579846e"
+  "first": 1798776000,
+  "last": 1799053200,
+  "source_at": 1798840826,
+  "sha256": "7d4fdceae94e59fa7c97b6c3178b72c1bce647442d65f88436391b6df8ea82ac"
 }
